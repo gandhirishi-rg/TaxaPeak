@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use TaxaPeak, please cite it as below."
+type: software
+title: "TaxaPeak: Software for Identifying Bacteria from Sanger Sequencing Reads"
+version: "0.4.3"
+date-released: "2026-12-18"
+doi: "10.5281/zenodo.25382240"
+license: CC-BY-NC-ND-4.0
+authors:
+  - family-names: "Gandhi"
+    given-names: "Rishi Rajendra"
+    orcid: "https://orcid.org/0000-0001-6173-9237"
+    affiliation: "CSIR-National Institute of Oceanography, Dona Paula, Goa, India"
+    affiliation: "Academy of Scientific and Innovative Research"
+  - family-names: "Khandeparker"
+    given-names: "Rakhee"
+    orcid: "https://orcid.org/0000-0001-5624-4483"
+    affiliation: "CSIR-National Institute of Oceanography, Dona Paula, Goa, India"
+    affiliation: "Academy of Scientific and Innovative Research"
+abstract: >-
+  TaxaPeak is an offline, point-and-click application for identifying bacteria
+  from Sanger 16S rRNA gene reads (.ab1 files). It trims the reads by quality,
+  joins forward and reverse reads, runs BLAST against NCBI's 16S type-strain
+  database on the user's own computer, names each sample with conservative
+  species and genus thresholds, and builds phylogenetic trees.
+keywords:
+  - Sanger sequencing
+  - 16S rRNA gene
+  - bacterial identification
+  - BLAST
+  - chromatogram
+  - phylogenetic tree
+  - R
+  - Shiny

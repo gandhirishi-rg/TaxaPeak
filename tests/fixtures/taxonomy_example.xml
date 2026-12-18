@@ -1,0 +1,103 @@
+<?xml version="1.0" ?>
+<!DOCTYPE TaxaSet PUBLIC "-//NLM//DTD Taxon, 14th January 2002//EN" "https://www.ncbi.nlm.nih.gov/entrez/query/DTD/taxon.dtd">
+<!-- Hand-made example in NCBI efetch (db=taxonomy) XML format, used by tests/test_pipeline.R.
+     Uses the 2025 ranks (domain, kingdom); E. coli uses the old 'superkingdom' rank on purpose. -->
+<TaxaSet>
+<Taxon><TaxId>1396</TaxId><ScientificName>Bacillus cereus</ScientificName><Rank>species</Rank>
+  <LineageEx>
+    <Taxon><TaxId>131567</TaxId><ScientificName>cellular organisms</ScientificName><Rank>cellular root</Rank></Taxon>
+    <Taxon><TaxId>2</TaxId><ScientificName>Bacteria</ScientificName><Rank>domain</Rank></Taxon>
+    <Taxon><TaxId>1783272</TaxId><ScientificName>Bacillati</ScientificName><Rank>kingdom</Rank></Taxon>
+    <Taxon><TaxId>1239</TaxId><ScientificName>Bacillota</ScientificName><Rank>phylum</Rank></Taxon>
+    <Taxon><TaxId>91061</TaxId><ScientificName>Bacilli</ScientificName><Rank>class</Rank></Taxon>
+    <Taxon><TaxId>1385</TaxId><ScientificName>Caryophanales</ScientificName><Rank>order</Rank></Taxon>
+    <Taxon><TaxId>186817</TaxId><ScientificName>Bacillaceae</ScientificName><Rank>family</Rank></Taxon>
+    <Taxon><TaxId>1386</TaxId><ScientificName>Bacillus</ScientificName><Rank>genus</Rank></Taxon>
+    <Taxon><TaxId>86661</TaxId><ScientificName>Bacillus cereus group</ScientificName><Rank>species group</Rank></Taxon>
+  </LineageEx></Taxon>
+<Taxon><TaxId>1428</TaxId><ScientificName>Bacillus thuringiensis</ScientificName><Rank>species</Rank>
+  <LineageEx>
+    <Taxon><TaxId>2</TaxId><ScientificName>Bacteria</ScientificName><Rank>domain</Rank></Taxon>
+    <Taxon><TaxId>1783272</TaxId><ScientificName>Bacillati</ScientificName><Rank>kingdom</Rank></Taxon>
+    <Taxon><TaxId>1239</TaxId><ScientificName>Bacillota</ScientificName><Rank>phylum</Rank></Taxon>
+    <Taxon><TaxId>91061</TaxId><ScientificName>Bacilli</ScientificName><Rank>class</Rank></Taxon>
+    <Taxon><TaxId>1385</TaxId><ScientificName>Caryophanales</ScientificName><Rank>order</Rank></Taxon>
+    <Taxon><TaxId>186817</TaxId><ScientificName>Bacillaceae</ScientificName><Rank>family</Rank></Taxon>
+    <Taxon><TaxId>1386</TaxId><ScientificName>Bacillus</ScientificName><Rank>genus</Rank></Taxon>
+  </LineageEx></Taxon>
+<Taxon><TaxId>1392</TaxId><ScientificName>Bacillus anthracis</ScientificName><Rank>species</Rank>
+  <LineageEx>
+    <Taxon><TaxId>2</TaxId><ScientificName>Bacteria</ScientificName><Rank>domain</Rank></Taxon>
+    <Taxon><TaxId>1783272</TaxId><ScientificName>Bacillati</ScientificName><Rank>kingdom</Rank></Taxon>
+    <Taxon><TaxId>1239</TaxId><ScientificName>Bacillota</ScientificName><Rank>phylum</Rank></Taxon>
+    <Taxon><TaxId>91061</TaxId><ScientificName>Bacilli</ScientificName><Rank>class</Rank></Taxon>
+    <Taxon><TaxId>1385</TaxId><ScientificName>Caryophanales</ScientificName><Rank>order</Rank></Taxon>
+    <Taxon><TaxId>186817</TaxId><ScientificName>Bacillaceae</ScientificName><Rank>family</Rank></Taxon>
+    <Taxon><TaxId>1386</TaxId><ScientificName>Bacillus</ScientificName><Rank>genus</Rank></Taxon>
+  </LineageEx></Taxon>
+<Taxon><TaxId>1405</TaxId><ScientificName>Bacillus mycoides</ScientificName><Rank>species</Rank>
+  <LineageEx>
+    <Taxon><TaxId>2</TaxId><ScientificName>Bacteria</ScientificName><Rank>domain</Rank></Taxon>
+    <Taxon><TaxId>1783272</TaxId><ScientificName>Bacillati</ScientificName><Rank>kingdom</Rank></Taxon>
+    <Taxon><TaxId>1239</TaxId><ScientificName>Bacillota</ScientificName><Rank>phylum</Rank></Taxon>
+    <Taxon><TaxId>91061</TaxId><ScientificName>Bacilli</ScientificName><Rank>class</Rank></Taxon>
+    <Taxon><TaxId>1385</TaxId><ScientificName>Caryophanales</ScientificName><Rank>order</Rank></Taxon>
+    <Taxon><TaxId>186817</TaxId><ScientificName>Bacillaceae</ScientificName><Rank>family</Rank></Taxon>
+    <Taxon><TaxId>1386</TaxId><ScientificName>Bacillus</ScientificName><Rank>genus</Rank></Taxon>
+  </LineageEx></Taxon>
+<Taxon><TaxId>1282</TaxId><ScientificName>Staphylococcus epidermidis</ScientificName><Rank>species</Rank>
+  <LineageEx>
+    <Taxon><TaxId>2</TaxId><ScientificName>Bacteria</ScientificName><Rank>domain</Rank></Taxon>
+    <Taxon><TaxId>1783272</TaxId><ScientificName>Bacillati</ScientificName><Rank>kingdom</Rank></Taxon>
+    <Taxon><TaxId>1239</TaxId><ScientificName>Bacillota</ScientificName><Rank>phylum</Rank></Taxon>
+    <Taxon><TaxId>91061</TaxId><ScientificName>Bacilli</ScientificName><Rank>class</Rank></Taxon>
+    <Taxon><TaxId>1385</TaxId><ScientificName>Caryophanales</ScientificName><Rank>order</Rank></Taxon>
+    <Taxon><TaxId>90964</TaxId><ScientificName>Staphylococcaceae</ScientificName><Rank>family</Rank></Taxon>
+    <Taxon><TaxId>1279</TaxId><ScientificName>Staphylococcus</ScientificName><Rank>genus</Rank></Taxon>
+  </LineageEx></Taxon>
+<Taxon><TaxId>29388</TaxId><ScientificName>Staphylococcus capitis</ScientificName><Rank>species</Rank>
+  <LineageEx>
+    <Taxon><TaxId>2</TaxId><ScientificName>Bacteria</ScientificName><Rank>domain</Rank></Taxon>
+    <Taxon><TaxId>1783272</TaxId><ScientificName>Bacillati</ScientificName><Rank>kingdom</Rank></Taxon>
+    <Taxon><TaxId>1239</TaxId><ScientificName>Bacillota</ScientificName><Rank>phylum</Rank></Taxon>
+    <Taxon><TaxId>91061</TaxId><ScientificName>Bacilli</ScientificName><Rank>class</Rank></Taxon>
+    <Taxon><TaxId>1385</TaxId><ScientificName>Caryophanales</ScientificName><Rank>order</Rank></Taxon>
+    <Taxon><TaxId>90964</TaxId><ScientificName>Staphylococcaceae</ScientificName><Rank>family</Rank></Taxon>
+    <Taxon><TaxId>1279</TaxId><ScientificName>Staphylococcus</ScientificName><Rank>genus</Rank></Taxon>
+  </LineageEx></Taxon>
+<Taxon><TaxId>1270</TaxId><ScientificName>Micrococcus luteus</ScientificName><Rank>species</Rank>
+  <LineageEx>
+    <Taxon><TaxId>2</TaxId><ScientificName>Bacteria</ScientificName><Rank>domain</Rank></Taxon>
+    <Taxon><TaxId>1783272</TaxId><ScientificName>Bacillati</ScientificName><Rank>kingdom</Rank></Taxon>
+    <Taxon><TaxId>201174</TaxId><ScientificName>Actinomycetota</ScientificName><Rank>phylum</Rank></Taxon>
+    <Taxon><TaxId>1760</TaxId><ScientificName>Actinomycetes</ScientificName><Rank>class</Rank></Taxon>
+    <Taxon><TaxId>85006</TaxId><ScientificName>Micrococcales</ScientificName><Rank>order</Rank></Taxon>
+    <Taxon><TaxId>1268</TaxId><ScientificName>Micrococcaceae</ScientificName><Rank>family</Rank></Taxon>
+    <Taxon><TaxId>1269</TaxId><ScientificName>Micrococcus</ScientificName><Rank>genus</Rank></Taxon>
+  </LineageEx></Taxon>
+<Taxon><TaxId>459525</TaxId><ScientificName>Micrococcus yunnanensis</ScientificName><Rank>species</Rank>
+  <LineageEx>
+    <Taxon><TaxId>2</TaxId><ScientificName>Bacteria</ScientificName><Rank>domain</Rank></Taxon>
+    <Taxon><TaxId>1783272</TaxId><ScientificName>Bacillati</ScientificName><Rank>kingdom</Rank></Taxon>
+    <Taxon><TaxId>201174</TaxId><ScientificName>Actinomycetota</ScientificName><Rank>phylum</Rank></Taxon>
+    <Taxon><TaxId>1760</TaxId><ScientificName>Actinomycetes</ScientificName><Rank>class</Rank></Taxon>
+    <Taxon><TaxId>85006</TaxId><ScientificName>Micrococcales</ScientificName><Rank>order</Rank></Taxon>
+    <Taxon><TaxId>1268</TaxId><ScientificName>Micrococcaceae</ScientificName><Rank>family</Rank></Taxon>
+    <Taxon><TaxId>1269</TaxId><ScientificName>Micrococcus</ScientificName><Rank>genus</Rank></Taxon>
+  </LineageEx></Taxon>
+<Taxon><TaxId>77133</TaxId><ScientificName>uncultured bacterium</ScientificName><Rank>species</Rank>
+  <LineageEx>
+    <Taxon><TaxId>2</TaxId><ScientificName>Bacteria</ScientificName><Rank>domain</Rank></Taxon>
+    <Taxon><TaxId>48479</TaxId><ScientificName>environmental samples</ScientificName><Rank>no rank</Rank></Taxon>
+  </LineageEx></Taxon>
+<Taxon><TaxId>562</TaxId><ScientificName>Escherichia coli</ScientificName><Rank>species</Rank>
+  <AkaTaxIds><TaxId>1637691</TaxId></AkaTaxIds>
+  <LineageEx>
+    <Taxon><TaxId>2</TaxId><ScientificName>Bacteria</ScientificName><Rank>superkingdom</Rank></Taxon>
+    <Taxon><TaxId>1224</TaxId><ScientificName>Pseudomonadota</ScientificName><Rank>phylum</Rank></Taxon>
+    <Taxon><TaxId>1236</TaxId><ScientificName>Gammaproteobacteria</ScientificName><Rank>class</Rank></Taxon>
+    <Taxon><TaxId>91347</TaxId><ScientificName>Enterobacterales</ScientificName><Rank>order</Rank></Taxon>
+    <Taxon><TaxId>543</TaxId><ScientificName>Enterobacteriaceae</ScientificName><Rank>family</Rank></Taxon>
+    <Taxon><TaxId>561</TaxId><ScientificName>Escherichia</ScientificName><Rank>genus</Rank></Taxon>
+  </LineageEx></Taxon>
+</TaxaSet>

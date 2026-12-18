@@ -1,0 +1,124 @@
+<?xml version="1.0"?>
+<!DOCTYPE BlastOutput PUBLIC "-//NCBI//NCBI BlastOutput/EN" "http://www.ncbi.nlm.nih.gov/dtd/NCBI_BlastOutput.dtd">
+<!-- Hand-made example in NCBI BLAST XML format, used by tests/test_pipeline.R.
+     The numbers are realistic but invented: they test the identification rules. -->
+<BlastOutput>
+  <BlastOutput_program>blastn</BlastOutput_program>
+  <BlastOutput_version>BLASTN 2.17.0+</BlastOutput_version>
+  <BlastOutput_db>rRNA_typestrains/16S_ribosomal_RNA</BlastOutput_db>
+  <BlastOutput_query-ID>Query_1</BlastOutput_query-ID>
+  <BlastOutput_query-def>S0001</BlastOutput_query-def>
+  <BlastOutput_query-len>1400</BlastOutput_query-len>
+  <BlastOutput_iterations>
+    <!-- 1: three Bacillus cereus-group species within 0.8 % -> genus only -->
+    <Iteration>
+      <Iteration_iter-num>1</Iteration_iter-num>
+      <Iteration_query-ID>Query_1</Iteration_query-ID>
+      <Iteration_query-def>S0001</Iteration_query-def>
+      <Iteration_query-len>1400</Iteration_query-len>
+      <Iteration_hits>
+        <Hit><Hit_num>1</Hit_num><Hit_id>ref|NR_115714.1|</Hit_id>
+          <Hit_def>Bacillus cereus ATCC 14579 16S ribosomal RNA, partial sequence</Hit_def>
+          <Hit_accession>NR_115714</Hit_accession><Hit_len>1474</Hit_len>
+          <Hit_hsps><Hsp><Hsp_num>1</Hsp_num><Hsp_bit-score>2580.1</Hsp_bit-score><Hsp_evalue>0</Hsp_evalue>
+            <Hsp_query-from>1</Hsp_query-from><Hsp_query-to>1400</Hsp_query-to>
+            <Hsp_identity>1398</Hsp_identity><Hsp_align-len>1400</Hsp_align-len></Hsp></Hit_hsps></Hit>
+        <Hit><Hit_num>2</Hit_num><Hit_id>ref|NR_043403.1|</Hit_id>
+          <Hit_def>Bacillus thuringiensis strain IAM 12077 16S ribosomal RNA, partial sequence</Hit_def>
+          <Hit_accession>NR_043403</Hit_accession><Hit_len>1450</Hit_len>
+          <Hit_hsps><Hsp><Hsp_num>1</Hsp_num><Hsp_bit-score>2570.2</Hsp_bit-score><Hsp_evalue>0</Hsp_evalue>
+            <Hsp_query-from>1</Hsp_query-from><Hsp_query-to>1400</Hsp_query-to>
+            <Hsp_identity>1396</Hsp_identity><Hsp_align-len>1400</Hsp_align-len></Hsp></Hit_hsps></Hit>
+        <Hit><Hit_num>3</Hit_num><Hit_id>ref|NR_041248.1|</Hit_id>
+          <Hit_def>Bacillus anthracis strain ATCC 14578 16S ribosomal RNA, partial sequence</Hit_def>
+          <Hit_accession>NR_041248</Hit_accession><Hit_len>1507</Hit_len>
+          <Hit_hsps><Hsp><Hsp_num>1</Hsp_num><Hsp_bit-score>2565.0</Hsp_bit-score><Hsp_evalue>0</Hsp_evalue>
+            <Hsp_query-from>1</Hsp_query-from><Hsp_query-to>1400</Hsp_query-to>
+            <Hsp_identity>1395</Hsp_identity><Hsp_align-len>1400</Hsp_align-len></Hsp></Hit_hsps></Hit>
+        <Hit><Hit_num>4</Hit_num><Hit_id>ref|NR_112630.1|</Hit_id>
+          <Hit_def>Bacillus mycoides strain DSM 2048 16S ribosomal RNA, partial sequence</Hit_def>
+          <Hit_accession>NR_112630</Hit_accession><Hit_len>1500</Hit_len>
+          <Hit_hsps><Hsp><Hsp_num>1</Hsp_num><Hsp_bit-score>2470.0</Hsp_bit-score><Hsp_evalue>0</Hsp_evalue>
+            <Hsp_query-from>1</Hsp_query-from><Hsp_query-to>1400</Hsp_query-to>
+            <Hsp_identity>1380</Hsp_identity><Hsp_align-len>1400</Hsp_align-len></Hsp></Hit_hsps></Hit>
+      </Iteration_hits>
+    </Iteration>
+    <!-- 2: clear species (next species is > 0.8 % lower); hit 2 has two HSPs -->
+    <Iteration>
+      <Iteration_iter-num>2</Iteration_iter-num>
+      <Iteration_query-ID>Query_2</Iteration_query-ID>
+      <Iteration_query-def>S0002</Iteration_query-def>
+      <Iteration_query-len>1380</Iteration_query-len>
+      <Iteration_hits>
+        <Hit><Hit_num>1</Hit_num><Hit_id>ref|NR_036904.1|</Hit_id>
+          <Hit_def>Staphylococcus epidermidis strain ATCC 14990 16S ribosomal RNA, partial sequence</Hit_def>
+          <Hit_accession>NR_036904</Hit_accession><Hit_len>1474</Hit_len>
+          <Hit_hsps><Hsp><Hsp_num>1</Hsp_num><Hsp_bit-score>2540.0</Hsp_bit-score><Hsp_evalue>0</Hsp_evalue>
+            <Hsp_query-from>1</Hsp_query-from><Hsp_query-to>1380</Hsp_query-to>
+            <Hsp_identity>1378</Hsp_identity><Hsp_align-len>1380</Hsp_align-len></Hsp></Hit_hsps></Hit>
+        <Hit><Hit_num>2</Hit_num><Hit_id>ref|NR_027519.1|</Hit_id>
+          <Hit_def>Staphylococcus capitis strain ATCC 27840 16S ribosomal RNA, partial sequence</Hit_def>
+          <Hit_accession>NR_027519</Hit_accession><Hit_len>1460</Hit_len>
+          <Hit_hsps>
+            <Hsp><Hsp_num>1</Hsp_num><Hsp_bit-score>1800.0</Hsp_bit-score><Hsp_evalue>0</Hsp_evalue>
+              <Hsp_query-from>1</Hsp_query-from><Hsp_query-to>1000</Hsp_query-to>
+              <Hsp_identity>979</Hsp_identity><Hsp_align-len>1000</Hsp_align-len></Hsp>
+            <Hsp><Hsp_num>2</Hsp_num><Hsp_bit-score>650.0</Hsp_bit-score><Hsp_evalue>1e-180</Hsp_evalue>
+              <Hsp_query-from>1001</Hsp_query-from><Hsp_query-to>1380</Hsp_query-to>
+              <Hsp_identity>372</Hsp_identity><Hsp_align-len>380</Hsp_align-len></Hsp>
+          </Hit_hsps></Hit>
+      </Iteration_hits>
+    </Iteration>
+    <!-- 3: top hit is "uncultured" (ignored); best named hits are 98.4 % -> genus -->
+    <Iteration>
+      <Iteration_iter-num>3</Iteration_iter-num>
+      <Iteration_query-ID>Query_3</Iteration_query-ID>
+      <Iteration_query-def>S0003</Iteration_query-def>
+      <Iteration_query-len>900</Iteration_query-len>
+      <Iteration_hits>
+        <Hit><Hit_num>1</Hit_num><Hit_id>gb|MN123456.1|</Hit_id>
+          <Hit_def>Uncultured bacterium clone SW-12 16S ribosomal RNA gene, partial sequence</Hit_def>
+          <Hit_accession>MN123456</Hit_accession><Hit_len>1300</Hit_len>
+          <Hit_hsps><Hsp><Hsp_num>1</Hsp_num><Hsp_bit-score>1662.0</Hsp_bit-score><Hsp_evalue>0</Hsp_evalue>
+            <Hsp_query-from>1</Hsp_query-from><Hsp_query-to>900</Hsp_query-to>
+            <Hsp_identity>900</Hsp_identity><Hsp_align-len>900</Hsp_align-len></Hsp></Hit_hsps></Hit>
+        <Hit><Hit_num>2</Hit_num><Hit_id>ref|NR_075062.2|</Hit_id>
+          <Hit_def>Micrococcus luteus strain NCTC 2665 16S ribosomal RNA, complete sequence</Hit_def>
+          <Hit_accession>NR_075062</Hit_accession><Hit_len>1525</Hit_len>
+          <Hit_hsps><Hsp><Hsp_num>1</Hsp_num><Hsp_bit-score>1580.0</Hsp_bit-score><Hsp_evalue>0</Hsp_evalue>
+            <Hsp_query-from>1</Hsp_query-from><Hsp_query-to>900</Hsp_query-to>
+            <Hsp_identity>886</Hsp_identity><Hsp_align-len>900</Hsp_align-len></Hsp></Hit_hsps></Hit>
+        <Hit><Hit_num>3</Hit_num><Hit_id>ref|NR_116578.1|</Hit_id>
+          <Hit_def>Micrococcus yunnanensis strain YIM 65004 16S ribosomal RNA, partial sequence</Hit_def>
+          <Hit_accession>NR_116578</Hit_accession><Hit_len>1474</Hit_len>
+          <Hit_hsps><Hsp><Hsp_num>1</Hsp_num><Hsp_bit-score>1570.0</Hsp_bit-score><Hsp_evalue>0</Hsp_evalue>
+            <Hsp_query-from>1</Hsp_query-from><Hsp_query-to>900</Hsp_query-to>
+            <Hsp_identity>884</Hsp_identity><Hsp_align-len>900</Hsp_align-len></Hsp></Hit_hsps></Hit>
+      </Iteration_hits>
+    </Iteration>
+    <!-- 4: nothing found -->
+    <Iteration>
+      <Iteration_iter-num>4</Iteration_iter-num>
+      <Iteration_query-ID>Query_4</Iteration_query-ID>
+      <Iteration_query-def>S0004</Iteration_query-def>
+      <Iteration_query-len>950</Iteration_query-len>
+      <Iteration_hits></Iteration_hits>
+      <Iteration_message>No hits found</Iteration_message>
+    </Iteration>
+    <!-- 5: only 89 % identical -> family level; taxonomy uses the OLD 'superkingdom' rank -->
+    <Iteration>
+      <Iteration_iter-num>5</Iteration_iter-num>
+      <Iteration_query-ID>Query_5</Iteration_query-ID>
+      <Iteration_query-def>S0005</Iteration_query-def>
+      <Iteration_query-len>1400</Iteration_query-len>
+      <Iteration_hits>
+        <Hit><Hit_num>1</Hit_num><Hit_id>ref|NR_024570.1|</Hit_id>
+          <Hit_def>Escherichia coli strain U 5/41 16S ribosomal RNA, partial sequence</Hit_def>
+          <Hit_accession>NR_024570</Hit_accession><Hit_len>1465</Hit_len>
+          <Hit_hsps><Hsp><Hsp_num>1</Hsp_num><Hsp_bit-score>1500.0</Hsp_bit-score><Hsp_evalue>0</Hsp_evalue>
+            <Hsp_query-from>1</Hsp_query-from><Hsp_query-to>1400</Hsp_query-to>
+            <Hsp_identity>1250</Hsp_identity><Hsp_align-len>1400</Hsp_align-len></Hsp></Hit_hsps></Hit>
+      </Iteration_hits>
+    </Iteration>
+  </BlastOutput_iterations>
+</BlastOutput>

@@ -1,0 +1,30 @@
+TaxaPeak
+Copyright (c) 2026 Rishi Rajendra Gandhi, Dr. Rakhee Khandeparker,
+Council of Scientific and Industrial Research (CSIR), India, and
+Academy of Scientific and Innovative Research (AcSIR), India
+
+Developed at CSIR-National Institute of Oceanography, Dona Paula, Goa 403 004,
+India, by Rishi Rajendra Gandhi (first author) and Dr. Rakhee Khandeparker
+(second author).
+
+This work is licensed under the Creative Commons
+Attribution-NonCommercial-NoDerivatives 4.0 International License
+(CC BY-NC-ND 4.0). To view a copy of this license, visit
+https://creativecommons.org/licenses/by-nc-nd/4.0/
+
+In short (the licence itself is what counts):
+  - You may use TaxaPeak, copy it and give it to others, free of charge,
+    as long as you name the authors and keep this notice.
+  - You may not use it, or copies of it, for commercial purposes, and you
+    may not sell it.
+  - You may not share changed versions of it.
+
+For commercial use, or to share a changed version, ask for permission:
+write to the authors at CSIR-National Institute of Oceanography,
+Dona Paula, Goa 403 004, India.
+
+Parts made by others keep their own licences and are not covered by this
+licence: the Sora font in app/www/fonts (SIL Open Font License 1.1, see
+OFL.txt there), and R, the R packages, BLAST+ and the NCBI 16S database,
+which the setup downloads from their own sources (see
+THIRD_PARTY_NOTICES.md).

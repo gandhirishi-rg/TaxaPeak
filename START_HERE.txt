@@ -1,0 +1,54 @@
+TaxaPeak  -  from chromatogram peaks to the name of your bacterium
+=============================================================
+
+FIRST TIME ON THIS COMPUTER (needs the internet once, 10-20 minutes)
+
+  1. Double-click   Setup_TaxaPeak.bat
+     It finds R (and installs R only if this computer has none), downloads the
+     R packages that are missing into this folder, checks that everything
+     works, gets BLAST+ (NCBI's own BLAST program) with NCBI's 16S database,
+     and puts a "TaxaPeak" shortcut with the TaxaPeak logo on your Desktop
+     and in the Start menu.
+     If Windows asks "Do you want to run this file?", choose Run.
+
+  2. Wait for the line   SETUP FINISHED
+
+EVERY TIME
+
+  3. Double-click the "TaxaPeak" shortcut on the Desktop
+     (or Start_TaxaPeak.bat in this folder).
+     TaxaPeak opens in your web browser. A small black window opens too:
+     leave it open while you work. Closing it stops TaxaPeak.
+
+  4. In the browser, follow the steps on the left:
+     Your files  ->  Your numbers  ->  Run  ->  Results  ->  Tree
+
+GOOD TO KNOW
+
+  * Your .ab1 files and your results stay on this computer. BLAST runs on
+    this computer too (BLAST+ with NCBI's 16S type-strain database): your
+    sequences are sent to NCBI only if you choose "At NCBI" in step 2.
+  * The quality check (trimming and joining) and BLAST on this computer work
+    without the internet. The taxonomy look-up after BLAST needs it.
+  * Try the "Quality check only" run first: it takes about a minute.
+  * BLAST at NCBI waits in NCBI's public queue - at busy times for hours.
+    BLAST on this computer takes seconds. Finished searches are saved; a
+    second run continues where the first one stopped.
+
+IF SOMETHING GOES WRONG
+
+  * Read  setup\setup_log.txt  - it holds everything the setup printed.
+  * The shortcut shows no logo or an old one? Start TaxaPeak once with it:
+    TaxaPeak gives its own shortcuts the current logo each time it starts
+    (what it did is in setup\shortcut_log.txt). Then press F5 on the Desktop.
+  * R is installed in an unusual folder and was not found? Write the full
+    path of Rscript.exe into the file  setup\r_path.txt  (one line), e.g.
+        D:\Softwares\R-4.6.2\bin\Rscript.exe
+    and run Setup_TaxaPeak.bat again.
+  * More help: README.md
+
+Copyright (c) 2026 Rishi Rajendra Gandhi, Dr. Rakhee Khandeparker,
+CSIR, India, and AcSIR, India.
+Licence CC BY-NC-ND 4.0: free to use and share; not to sell or change.
+See LICENSE.txt.
+Authors: Rishi Rajendra Gandhi and Dr. Rakhee Khandeparker, CSIR-NIO, Goa.
